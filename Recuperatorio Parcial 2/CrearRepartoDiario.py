@@ -11,10 +11,13 @@ class CrearRepartoDiario:
         articulosDisponibles = []
        
         archivo = open("C:/Users/mimin/Desktop/programacion/nuevo/Recuperatorio Parcial 2/tab_articulos_venta.txt", "r", encoding="cp1252")
-        archivo.readline()
+        # Diferentes rutas  encoding="cp1252" para caracteres especiales y ñ
+        #encoding="utf-8" 
+        archivo.readline() #saltar primera linea
 
         for linea in archivo:
-            datos = linea.strip().split("\t")
+            datos = linea.strip().split("\t") #por tabulaciones
+            #datos = linea.strip().split(",") "por coma"
 
             articulo = Articulo(
                 datos[0],
