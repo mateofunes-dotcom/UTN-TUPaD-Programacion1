@@ -1,0 +1,9 @@
+Codigo	Denominacion	Rubro	Marca	Precio
+1	Arroz 1kg	Alimentos	    Marolio	    1500
+2	Fideos 500g	Alimentos	    Matarazzo	1200
+3	Aceite 900ml	Aceites 	Cocinero	2800
+4	Azucar 1kg	Alimentos	    Ledesma	    1700
+5	Leche 1L	Lacteos	    La Serenisima	1900
+6	Galletitas 300g	Galletitas	Bagley  	2100
+7	Cafe 250g	Infusiones      Arlistan    3500
+8	Yerba 1kg	Infusiones	   Playadito   	4200
